@@ -1,0 +1,129 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-auto-rows: 180px;
+    grid-auto-flow: dense;
+    gap: 12px;
+    padding: 15px;
+}
+
+figure {
+    margin: 0;
+    position: relative;
+}
+
+figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+figcaption {
+    position: absolute;
+    bottom: 0;
+    background: #0009;
+    color: white;
+    width: 100%;
+    padding: 8px;
+}
+
+.wide {
+    grid-column: span 2;
+}
+
+.tall {
+    grid-row: span 2;
+}
+
+/* Dashboard */
+
+.dashboard {
+    display: grid;
+    min-height: 100vh;
+    gap: 16px;
+    padding: 16px;
+    grid-template-columns: 220px repeat(3, 1fr);
+    grid-template-rows: 60px 100px 1fr 40px;
+    grid-template-areas:
+        "top top top top"
+        "side users sales orders"
+        "side chart chart activity"
+        "foot foot foot foot";
+}
+
+header {
+    grid-area: top;
+    background: lightblue;
+    padding: 15px;
+}
+
+aside {
+    grid-area: side;
+    background: #ddd;
+    padding: 15px;
+}
+
+.users {
+    grid-area: users;
+}
+
+.sales {
+    grid-area: sales;
+}
+
+.orders {
+    grid-area: orders;
+}
+
+.chart {
+    grid-area: chart;
+}
+
+.activity {
+    grid-area: activity;
+}
+
+.dashboard section {
+    background: #e8f1fc;
+    padding: 15px;
+}
+
+footer {
+    grid-area: foot;
+    background: lightblue;
+    padding: 10px;
+}
+
+table {
+    width: 100%;
+}
+
+@media (max-width: 800px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "top"
+            "users"
+            "sales"
+            "orders"
+            "chart"
+            "activity"
+            "side"
+            "foot";
+    }
+}

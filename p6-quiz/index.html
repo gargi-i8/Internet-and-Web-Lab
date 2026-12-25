@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quiz Game</title><link rel="stylesheet" href="style.css"></head><body>
+<main class="container"><section id="start"><h1>General Knowledge Quiz</h1><p>8 questions · 15 seconds each</p><button id="startBtn">Start Quiz</button></section>
+<section id="game" class="hidden"><p id="progress"></p><p>Time: <b id="time">15</b>s</p><div class="bar"><div id="barFill"></div></div><h2 id="question"></h2><div id="options"></div><p id="feedback"></p></section>
+<section id="result" class="hidden"><h1>Quiz complete!</h1><p id="score"></p><div class="row"><input id="playerName" placeholder="Your name"><button id="saveScore">Save score</button><button id="again">Play again</button></div><h2>Top 5</h2><ol id="leaderboard"></ol></section>
+<section class="card"><h2>Emoji picker</h2><button id="emojiToggle">Choose emoji</button><div id="emojiPanel" class="hidden"><input id="emojiSearch" placeholder="Search emoji"><div id="emojiList"></div></div></section></main><script src="app.js"></script></body></html>
